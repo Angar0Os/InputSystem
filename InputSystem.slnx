@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="InputSystem/InputSystem.vcxproj" Id="39f322a7-c7ad-4afd-aee3-f33df881204f" />
+  <Project Path="TestLib/TestLib.vcxproj" Id="dfa6a878-2e54-408b-80cb-42d6d1bb96e4">
+    <BuildDependency Project="InputSystem/InputSystem.vcxproj" />
+  </Project>
+</Solution>
